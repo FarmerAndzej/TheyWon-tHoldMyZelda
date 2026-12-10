@@ -1,4 +1,4 @@
-# Wake the f*ck up, samuraju. Mamy korporację do pokonania.
+# Wake the f*ck up, samuraj. Mamy korporację do pokonania.
 
 Gra kupiona. Termin dostępny. Korporacyjny system ma jednak inne plany.
 
